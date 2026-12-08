@@ -7,6 +7,6 @@ Set up Project With GitHub
 5. Model Deployment
 
 CI/CD Pipelines - GitHub Actions
-Deployment - AWS
+Deployment - Azure
 
 https://studentperformance-hyd2fdhchebjhkax.swedencentral-01.azurewebsites.net/predictdata
