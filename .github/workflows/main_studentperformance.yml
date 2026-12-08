@@ -7,7 +7,7 @@ name: Build and deploy Python app to Azure Web App - studentperformance
 on:
   push:
     branches:
-      - main
+      - 'main'
   workflow_dispatch:
 
 jobs:
@@ -63,9 +63,9 @@ jobs:
       - name: Login to Azure
         uses: azure/login@v2
         with:
-          client-id: ${{ secrets.AZUREAPPSERVICE_CLIENTID_90D5BAE7D9EA41F0A35D3BE5BD4CD6B7 }}
-          tenant-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_A4AB339BBF234977BC7164DC2F524847 }}
-          subscription-id: ${{ secrets.AZUREAPPSERVICE_SUBSCRIPTIONID_BC053C27F21F4F62B2A361689CD8B5FE }}
+          client-id: ${{ secrets.AZUREAPPSERVICE_CLIENTID_8549C956EE064261B3971A7122FCF211 }}
+          tenant-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_B303BA23452A4F0AB30CA033D5748250 }}
+          subscription-id: ${{ secrets.AZUREAPPSERVICE_SUBSCRIPTIONID_2ED152208E9B47D2B868458A153C7088 }}
 
       - name: 'Deploy to Azure Web App'
         uses: azure/webapps-deploy@v3
