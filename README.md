@@ -10,4 +10,4 @@ Set up Project With GitHub
 CI/CD Pipelines - GitHub Actions
 Deployment - Azure
 
-https://studentperformance-hyd2fdhchebjhkax.swedencentral-01.azurewebsites.net/
+https://studentperformance-hyd2fdhchebjhkax.swedencentral-01.azurewebsites.net/predictdata
